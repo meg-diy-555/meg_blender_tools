@@ -13,12 +13,11 @@ BlenderScripts/                 … ワークスペース（Script Directories �
       Texture/                  … Texture タブ
       Armature/                 … Armature タブ
       FBX/                      … FBX タブ
-    BoneConverterFromUnityHumanoidToStyle3D/
   load_in_blender.py
   README.md
 ```
 
-実行・インストールの本体は `addons/meg_blender_tools` です。`BoneConverterFromUnityHumanoidToStyle3D` は `__init__.py` が無いため、Blender のアドオン一覧には出ません。
+実行・インストールの本体は `addons/meg_blender_tools` です。
 
 ## 含まれるツール
 
@@ -170,12 +169,6 @@ VRChat / Unity 向けの固定オプションで FBX を読み書きします。
 4. **インポート** または **エクスポート**。
 5. エクスポート先が既にあるときは上書き確認が出る。
 6. 必要なら **Apply All Transform**（選択オブジェクトに位置・回転・スケールを適用）。
-
-### Humanoid → Style3D
-
-1. 変換したい Armature を選択する。
-2. **Style3D** タブ → **Humanoid → Style3D に変換**。
-3. 詳細ログは **Window → Toggle System Console**。
 
 ## 開発時の実行
 
