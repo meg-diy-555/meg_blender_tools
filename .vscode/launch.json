@@ -1,0 +1,57 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "FBX for VRChat 自己テスト",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/addons/meg_blender_tools/FBX/fbx_for_vrchat.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "ArmatureModifier 自己テスト",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/addons/meg_blender_tools/Armature/armature_modifier.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "UDIM パス自己テスト",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/addons/meg_blender_tools/Texture/udim_path_resolve.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "WeightTransfer 自己テスト",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/addons/meg_blender_tools/Weight/weight_transfer.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Hungarian 自己テスト",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/addons/meg_blender_tools/VPT/vertex_position_transfer.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Blender でアドオンを読み込み",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${env:BLENDER_EXE}",
+      "args": [
+        "--python",
+        "${workspaceFolder}/load_in_blender.py"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""Weight タブ — Weight Transfer。"""

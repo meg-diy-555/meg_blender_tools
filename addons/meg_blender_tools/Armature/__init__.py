@@ -1,0 +1,1 @@
+"""Armature タブ — Armature Modifier。"""
